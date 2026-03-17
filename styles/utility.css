@@ -1,0 +1,46 @@
+.container {
+  --max-width: 375px;
+  width: min(var(--max-width), 100% - 2rem * 2);
+  /* border: solid violet; */
+  margin-inline: auto;
+}
+
+.desktop-only {
+  display: none;
+}
+
+.even-columns {
+  display: grid;
+  gap: 1rem;
+}
+
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.desktop-only {
+  display: none;
+}
+
+.grid {
+  display: grid;
+}
+
+@media (width >= 80em){
+  .container {
+    --max-width: 80rem;
+  }
+
+  .desktop-only {
+    display: initial;
+  }
+
+  .even-columns {
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+  }
+}
