@@ -25,7 +25,7 @@
 
   --gradient-border: linear-gradient(90deg, #77C0AF 0%, #D1DC97 14.84%, #E9A9B3 32.15%, #D586E0 65.79%, #91A1FA 84.58%);
 
-  --gradient-backgroud: linear-gradient(90deg, #D586E0 0%, #91A1FA 98.93%);
+  --gradient-background: linear-gradient(90deg, #D586E0 0%, #91A1FA 98.93%);
 
   --gradient-content: linear-gradient(90deg, #C7C9CC 0%, #3D3D3D 100%);
 
@@ -44,8 +44,14 @@
   --paragraph-small: 500 .75rem/150% var(--font-family-flex);
   --label-medium: 700 1.25rem/150% var(--font-family-flex);
   --label-small: 700 1rem/150% var(--font-family-flex);
+  --label-large: 700 1.25rem/150% var(--font-family-flex);
 
    
 } 
+
+body {
+  display: flex;
+  flex-direction: column;
+}
 
 

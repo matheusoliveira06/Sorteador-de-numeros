@@ -43,16 +43,38 @@
           <span>100</span>
         </div>
       </div>
-      <div class="no-repeat">
-        <input type="checkbox" name="checked" id="checked">
-        <label for="checked">Não repetir número</label>
-      </div>
-      <input type="button" value="sortear">
-      <label for="sortear">
-        <span>Sortear</span>
-        <img src="assets/icons/arrowright.svg" alt="Seta para direita">
+      <label for="no-repeat" class="no-repeat flex">
+        <span class="switch">
+          <input type="checkbox" id="no-repeat"> 
+          <span class="slider"></span>
+        </span>
+
+        <span class="text">Não repetir número</span>
       </label>
       
+      <button type="submit" class="sortear container">
+        <span>Sortear</span>
+        <img src="assets/icons/arrowright.svg" alt="">
+      </button>
+      
+    </section>
+
+    <section class="questions">
+      <div class="items">
+        <h3>
+          <img src="assets/icons/question.svg" alt="Icon Question">
+          <span>Como funciona o sorteador de números?</span>
+        </h3>
+        <p>O sorteador utiliza um algoritmo de geração aleatória para criar números dentro do intervalo especificado pelo usuário.</p>
+      </div>
+
+      <div class="items">
+        <h3>
+          <img src="assets/icons/question.svg" alt="Icon Question">
+          <span>Posso escolher o intervalo dos números?</span>
+        </h3>
+        <p>Sim, você pode definir os valores mínimo e máximo para o intervalo dos números sorteados.</p>
+      </div>
     </section>
   </main>
 
