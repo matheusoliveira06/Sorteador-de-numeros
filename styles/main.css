@@ -39,6 +39,8 @@
       -webkit-appearance: none;
       margin: 0;  
       text-align: center;
+      min-width: 4rem;
+    
     }
 
     input[type="number"]::-webkit-inner-spin-button,
@@ -137,6 +139,7 @@
     text-transform: uppercase;
     display: flex;
     justify-content: center;
+    align-items: center;
   }
 
   & .ordem-resultado {
