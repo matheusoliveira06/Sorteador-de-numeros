@@ -30,17 +30,18 @@
       <div class="numbers">
         <div class="card">
           <span>números</span>
-          <span>2</span>
+          <input type="number" id="numeros" value="2" min="1" max="2">
+        </div>
+ 
+        <div class="card">
+          <span>de</span>
+          <input type="number" id="min" value="1" min="1" max="99">
         </div>
 
         <div class="card">
-          <span>de</span>
-          <span>1</span>
-        </div>
-
-        <div class="card">
-          <span>de</span>
-          <span>100</span>
+          <span>até</span>
+          <input type="number" id="max" value="100" min="2"
+          max="100">
         </div>
       </div>
       <label for="no-repeat" class="no-repeat flex">
@@ -57,6 +58,17 @@
         <img src="assets/icons/arrowright.svg" alt="">
       </button>
       
+    </section>
+
+    <section class="result display-none">
+      <h1>Resultado do sorteio</h1>
+      <div class="ordem-resultado">1º resultado</div>
+      <div class="numero-resultado">23 14</div>
+
+      <button type="submit" class="sortear container">
+        <span>Sortear novamente</span>
+        <img src="assets/icons/restart.svg" alt="logo restart">
+      </button>
     </section>
 
     <section class="questions">
@@ -78,5 +90,6 @@
     </section>
   </main>
 
+<script src="scripts.js"></script>
 </body>
 </html>
